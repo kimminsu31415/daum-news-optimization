@@ -1,0 +1,2125 @@
+{
+  "frames": [
+    {
+      "name": "경제",
+      "code": 273,
+      "nodeKey": null,
+      "uiType": "BUTTON",
+      "nodeType": "SUB_CATEGORY",
+      "position": 4,
+      "attributes": {
+        "code": "economic",
+        "url": "https://news.daum.net/economy"
+      },
+      "children": [
+        {
+          "name": "경제",
+          "code": 273,
+          "nodeKey": null,
+          "uiType": "BUTTON",
+          "nodeType": "SUB_CATEGORY",
+          "position": 5,
+          "attributes": {
+            "code": "economic",
+            "url": "https://news.daum.net/economy"
+          },
+          "children": [
+            {
+              "name": "경제판 1",
+              "code": 282,
+              "nodeKey": null,
+              "uiType": "PAN_2_1",
+              "nodeType": "PAN",
+              "position": 1,
+              "attributes": {},
+              "children": [
+                {
+                  "name": "이미지 슬롯",
+                  "code": 298,
+                  "nodeKey": null,
+                  "uiType": "IMAGE_SLOT",
+                  "nodeType": "SLOT",
+                  "position": 1,
+                  "attributes": {
+                    "schema": [{ "title": "sourceName", "type": "" }],
+                    "spec": "S336x200a.q80",
+                    "estatePosition": "5"
+                  },
+                  "children": [],
+                  "contents": {
+                    "data": [
+                      {
+                        "id": "hamny-20251222142005389",
+                        "impressionId": "control",
+                        "title": "메모리 업계의 잠자던 사자가 드디어 깨어났습니다 - 곽상준 대표 (매트릭스 투자자문)[성공예감]",
+                        "url": "https://v.daum.net/v/20251222142005389",
+                        "displayType": "VIDEO",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/kbs/20251222142006716iwiw.jpg",
+                        "sourceName": "KBS",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202210/17/65/20221017001624263ve0p.jpeg",
+                        "createdAt": "2025/12/22 14:20:05",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-20251222142005389"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "많이 본 뉴스",
+                              "[테스트] LLM 비정상기사",
+                              "주식",
+                              "순매수",
+                              "[1차] 경제 최신뉴스",
+                              "퀴즈 뉴스풀",
+                              "KBS",
+                              "성공예감",
+                              "[종합순] [자체기사] 라디오 원본",
+                              "[종합순] 비복제기사(원천보도)"
+                            ],
+                            "clusterId": [
+                              5852853, 6043171, 5001079, 5726995, 5972146,
+                              6037398, 410, 5815770, 5121256, 5913282
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [
+                              71, 42, 11, 11, 55, 55, 21, 25, 42, 42
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222142005389",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222142005389",
+                            "toros_click_ordnum": 1,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-20251222142005389"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222142005389",
+                            "data-tiara-type": "VIDEO",
+                            "data-tiara-name": "메모리 업계의 잠자던 사자가 드디어 깨어났습니다 - 곽상준 대표 (매트릭스 투자자문)[성공예감]",
+                            "data-tiara-provider": "KBS",
+                            "data-tiara-provider_id": "media-327",
+                            "data-tiara-author": "KBS",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222174040549",
+                        "impressionId": "control",
+                        "title": "SKT, 2조 보상안 거부 수순..쿠팡에도 영향",
+                        "url": "https://v.daum.net/v/20251222174040549",
+                        "displayType": "VIDEO",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/kedtv/20251222174041022vnpy.jpg",
+                        "sourceName": "한국경제TV",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/02/65/20220802040254544iiy5.png",
+                        "createdAt": "2025/12/22 17:40:40",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-20251222174040549"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "봇 테스트",
+                              "[개인화] IT",
+                              "[종합순] 언론사픽_주요중복",
+                              "[언론사픽] 주요뉴스",
+                              "[언론사픽] 탐독순",
+                              "[테스트] LLM 비정상기사",
+                              "[주요-1차] 경제",
+                              "[종합순] 편집메타_중복",
+                              "[승인] 퀴즈풀_주요뉴스",
+                              "[양호-종합순] 롱폼 기사(2000자 이상)",
+                              "경제",
+                              "한국경제TV",
+                              "[이슈] 쿠팡 유출사태",
+                              "[1차] 경제 최신뉴스",
+                              "SK",
+                              "[주요-2차] 산업",
+                              "KT"
+                            ],
+                            "clusterId": [
+                              6035671, 5960667, 5890448, 5590543, 5590576,
+                              6043171, 5972129, 5890449, 6064097, 5910822,
+                              5000019, 494, 6126913, 5972146, 6015330, 5969821,
+                              6015354
+                            ],
+                            "clusterOperationGroup": [
+                              "WEATHER",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [
+                              31, 42, 42, 42, 42, 42, 55, 42, 42, 42, 11, 21, 1,
+                              55, 79, 55, 79
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222174040549",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222174040549",
+                            "toros_click_ordnum": 2,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-20251222174040549"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222174040549",
+                            "data-tiara-type": "VIDEO",
+                            "data-tiara-name": "SKT, 2조 보상안 거부 수순..쿠팡에도 영향",
+                            "data-tiara-provider": "한국경제TV",
+                            "data-tiara-provider_id": "media-134",
+                            "data-tiara-author": "홍헌표 기자",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-qPa40DAiQj",
+                        "impressionId": "control",
+                        "title": "아무도 몰랐다! 북한 도발이 이 회사 매출을 폭등시킨 뜻밖의 비밀",
+                        "url": "https://v.daum.net/v/qPa40DAiQj",
+                        "displayType": "IMAGE",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/newsaybiz/20251222170002988wjsm.jpg",
+                        "sourceName": "노머니",
+                        "sourceImageUrl": "https://t1.kakaocdn.net/harmony_static/daumchannel/channel/6789cb1d57b3ab779660a047.png",
+                        "createdAt": "2025/12/22 17:00:02",
+                        "serviceCode": "contentview",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-qPa40DAiQj"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "경제",
+                              "[취소-관심사] 블랙CP",
+                              "[통합피드] 콘텐츠뷰_블랙CP",
+                              "[관심사] 화이트_콘텐츠뷰"
+                            ],
+                            "clusterId": [5000019, 5931664, 6023006, 5931662],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "INTEREST",
+                              "INTEREST",
+                              "INTEREST"
+                            ],
+                            "clusterTypeId": [11, 42, 42, 42],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-qPa40DAiQj",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "콘텐츠뷰",
+                            "toros_event_meta_id": "hamny-qPa40DAiQj",
+                            "toros_click_ordnum": 3,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-qPa40DAiQj"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-qPa40DAiQj",
+                            "data-tiara-type": "IMAGE",
+                            "data-tiara-name": "아무도 몰랐다! 북한 도발이 이 회사 매출을 폭등시킨 뜻밖의 비밀",
+                            "data-tiara-provider": "노머니",
+                            "data-tiara-provider_id": "contentview-540921",
+                            "data-tiara-author": "뉴세이",
+                            "data-tiara-category": "비즈니스",
+                            "data-tiara-category_id": "industry",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-VnOKXNLxsx",
+                        "impressionId": "control",
+                        "title": "불황에도 간판을 내리지 않는 이유: 철물점이 폐업률 낮은 경제적 비결",
+                        "url": "https://v.daum.net/v/VnOKXNLxsx",
+                        "displayType": "IMAGE",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/21/552433-xhJpEk9/20251221213737642cjmm.png",
+                        "sourceName": "이코노픽스",
+                        "sourceImageUrl": "https://t1.kakaocdn.net/harmony_static/daumchannel/channel/68f5f4321c7af520cae7895c.png",
+                        "createdAt": "2025/12/21 21:37:37",
+                        "serviceCode": "contentview",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-VnOKXNLxsx"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": ["경제", "생활경제"],
+                            "clusterId": [5000019, 5623587],
+                            "clusterOperationGroup": ["INTEREST", "INTEREST"],
+                            "clusterTypeId": [11, 11],
+                            "clusterKeywordType": ["NONE", "INTEREST"],
+                            "contentUniqueKey": "hamny-VnOKXNLxsx",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "콘텐츠뷰",
+                            "toros_event_meta_id": "hamny-VnOKXNLxsx",
+                            "toros_click_ordnum": 4,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-VnOKXNLxsx"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-VnOKXNLxsx",
+                            "data-tiara-type": "IMAGE",
+                            "data-tiara-name": "불황에도 간판을 내리지 않는 이유: 철물점이 폐업률 낮은 경제적 비결",
+                            "data-tiara-provider": "이코노픽스",
+                            "data-tiara-provider_id": "contentview-552433",
+                            "data-tiara-author": "행복돌이",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "contentsStatus": { "data": "SUCCESS" }
+                },
+                {
+                  "name": "텍스트 슬롯",
+                  "code": 299,
+                  "nodeKey": null,
+                  "uiType": "TEXT_SLOT",
+                  "nodeType": "SLOT",
+                  "position": 2,
+                  "attributes": {},
+                  "children": [],
+                  "contents": {
+                    "data": [
+                      {
+                        "id": "hamny-20251222163408567",
+                        "impressionId": "control",
+                        "title": "\"美 고용, 월 2만명 씩 감소..노동시장 수축중\" [박신영이 만난 월가 사람들]",
+                        "url": "https://v.daum.net/v/20251222163408567",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/ked/20251222171550939xnfm.jpg",
+                        "sourceName": "한국경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202207/11/65/20220711020749961vcp9.jpeg",
+                        "createdAt": "2025/12/22 16:34:08",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222163408567"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "애널리스트 리포트",
+                              "[테스트] LLM 비정상기사",
+                              "[양호-종합순] 롱폼 기사(2000자 이상)",
+                              "경제",
+                              "국제",
+                              "[주요-1차] 국제",
+                              "[사용] 라이언 편집참고용",
+                              "[주요-2차] 북미",
+                              "[자체기사] 인터뷰(경제인) 2000자 이상",
+                              "[\uD83D\uDC4D자체기사] 기획기사",
+                              "[종합순] 비복제기사(원천보도)",
+                              "인터뷰 기사 수집용"
+                            ],
+                            "clusterId": [
+                              5682885, 6043171, 5910822, 5000019, 5889471,
+                              5968164, 5085535, 5969836, 6059374, 6058277,
+                              5913282, 6088099
+                            ],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [
+                              11, 42, 42, 11, 55, 55, 31, 55, 42, 42, 42, 42
+                            ],
+                            "clusterKeywordType": [
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222163408567",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222163408567",
+                            "toros_click_ordnum": 1,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222163408567"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222163408567",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "\"美 고용, 월 2만명 씩 감소..노동시장 수축중\" [박신영이 만난 월가 사람들]",
+                            "data-tiara-provider": "한국경제",
+                            "data-tiara-provider_id": "media-3",
+                            "data-tiara-author": "박신영",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222105743053",
+                        "impressionId": "control",
+                        "title": "'통합 HD현대중공업' 훈풍에 현대마린엔진 강세[오늘의 급등주]",
+                        "url": "https://v.daum.net/v/20251222105743053",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/weeklydonga/20251222105744446dpkr.jpg",
+                        "sourceName": "주간동아",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/16/65/202208160746132209gmq.jpeg",
+                        "createdAt": "2025/12/22 10:57:43",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222105743053"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[언론사픽] 탐독순",
+                              "많이 본 뉴스",
+                              "봇 테스트",
+                              "[언론사픽] 매거진_시사/경제",
+                              "[언론사픽] 주요뉴스",
+                              "주식",
+                              "경제",
+                              "[1차] 경제 최신뉴스",
+                              "HD현대",
+                              "[뉴스홈] 시사매거진",
+                              "오늘의 급등주",
+                              "HD현대중공업",
+                              "[개인화] 국내주식"
+                            ],
+                            "clusterId": [
+                              5590576, 5852853, 6035671, 5600318, 5590543,
+                              5001079, 5889429, 5972146, 6015380, 5972111,
+                              6112490, 6015338, 5946788
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "WEATHER",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [
+                              42, 71, 31, 42, 42, 11, 55, 55, 79, 55, 30, 79, 42
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222105743053",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222105743053",
+                            "toros_click_ordnum": 2,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222105743053"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222105743053",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "'통합 HD현대중공업' 훈풍에 현대마린엔진 강세[오늘의 급등주]",
+                            "data-tiara-provider": "주간동아",
+                            "data-tiara-provider_id": "media-228",
+                            "data-tiara-author": "김우정 기자 friend@donga.com",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222174347659",
+                        "impressionId": "control",
+                        "title": "'반도체 부활' 외친 日 \"원전 전력 100% 사용하면 투자비 절반 지원\"",
+                        "url": "https://v.daum.net/v/20251222174347659",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/seouleconomy/20251222185526965jvfi.jpg",
+                        "sourceName": "서울경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/16/65/20220816053830865p484.png",
+                        "createdAt": "2025/12/22 17:43:47",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222174347659"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[언론사픽] 탐독순",
+                              "[테스트] LLM 비정상기사",
+                              "[양호-종합순] 롱폼 기사(2000자 이상)",
+                              "기획재정부",
+                              "국제",
+                              "반도체 소식",
+                              "[2차] 일본 전체뉴스",
+                              "[주요-1차] 국제",
+                              "[주요-2차] 여론조사",
+                              "[주요-2차] 일본"
+                            ],
+                            "clusterId": [
+                              5590576, 6043171, 5910822, 5655578, 5889471,
+                              5556194, 5977203, 5968164, 5974973, 5969839
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [
+                              42, 42, 42, 11, 55, 11, 55, 55, 55, 55
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222174347659",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222174347659",
+                            "toros_click_ordnum": 3,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222174347659"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222174347659",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "'반도체 부활' 외친 日 \"원전 전력 100% 사용하면 투자비 절반 지원\"",
+                            "data-tiara-provider": "서울경제",
+                            "data-tiara-provider_id": "media-129",
+                            "data-tiara-author": "박윤선 기자",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222150204258",
+                        "impressionId": "control",
+                        "title": "\"슈퍼사이클과 개혁 만났다\"..모간스탠리가 본 2026년 한국증시",
+                        "url": "https://v.daum.net/v/20251222150204258",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/moneytoday/20251222152140122zbfm.jpg",
+                        "sourceName": "머니투데이",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202207/14/65/20220714001152992xipb.jpeg",
+                        "createdAt": "2025/12/22 15:02:04",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222150204258"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "경제",
+                              "증시 정보",
+                              "[주요-1차] 경제",
+                              "[1차] 경제 최신뉴스",
+                              "[주요-2차] 경제정책",
+                              "모간스탠리",
+                              "[자체기사] 인터뷰(기타) 2000자 이상",
+                              "인터뷰 기사 수집용"
+                            ],
+                            "clusterId": [
+                              5889429, 5034613, 5972129, 5972146, 5970382,
+                              6015738, 6113554, 6088099
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [55, 11, 55, 55, 55, 80, 42, 42],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222150204258",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222150204258",
+                            "toros_click_ordnum": 4,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222150204258"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222150204258",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "\"슈퍼사이클과 개혁 만났다\"..모간스탠리가 본 2026년 한국증시",
+                            "data-tiara-provider": "머니투데이",
+                            "data-tiara-provider_id": "media-5",
+                            "data-tiara-author": "김창현 기자",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222170604115",
+                        "impressionId": "control",
+                        "title": "'세계 1위' 압도적 생산능력..'6.8조 잭팟' 터진 한국 회사",
+                        "url": "https://v.daum.net/v/20251222170604115",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/ked/20251222170606262hsya.jpg",
+                        "sourceName": "한국경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202207/11/65/20220711020749961vcp9.jpeg",
+                        "createdAt": "2025/12/22 17:06:04",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222170604115"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "기획재정부",
+                              "[주요-1차] IT/과학",
+                              "선정성_test",
+                              "[테스트] LLM 비정상기사",
+                              "IT"
+                            ],
+                            "clusterId": [
+                              5655578, 5972145, 5960468, 6043171, 5889434
+                            ],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [11, 55, 42, 42, 55],
+                            "clusterKeywordType": [
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222170604115",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222170604115",
+                            "toros_click_ordnum": 5,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222170604115"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222170604115",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "'세계 1위' 압도적 생산능력..'6.8조 잭팟' 터진 한국 회사",
+                            "data-tiara-provider": "한국경제",
+                            "data-tiara-provider_id": "media-3",
+                            "data-tiara-author": "안대규",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222181042693",
+                        "impressionId": "control",
+                        "title": "한국 베네치아 꿈꾼 '새만금 수변도시',  전국 여윳돈 예상 밖 '관심 저조' 이유는?",
+                        "url": "https://v.daum.net/v/20251222181042693",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/pressian/20251222181043924embt.jpg",
+                        "sourceName": "프레시안",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/16/65/20220816040321369ohec.jpeg",
+                        "createdAt": "2025/12/22 18:10:42",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222181042693"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[테스트] LLM 정상기사",
+                              "부동산",
+                              "[개인화] 부동산"
+                            ],
+                            "clusterId": [6067480, 5001212, 5947052],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [42, 11, 42],
+                            "clusterKeywordType": ["NONE", "INTEREST", "NONE"],
+                            "contentUniqueKey": "hamny-20251222181042693",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222181042693",
+                            "toros_click_ordnum": 6,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222181042693"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222181042693",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "한국 베네치아 꿈꾼 '새만금 수변도시',  전국 여윳돈 예상 밖 '관심 저조' 이유는?",
+                            "data-tiara-provider": "프레시안",
+                            "data-tiara-provider_id": "media-12",
+                            "data-tiara-author": "박기홍 기자",
+                            "data-tiara-category": "부동산",
+                            "data-tiara-category_id": "real_estate",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222174258621",
+                        "impressionId": "control",
+                        "title": "토허구역 해제→확대 재지정→서울 전역으로···정책 혼선에 집값 오르고 전세값도 불안[2025 부동산시장 결산-정책]",
+                        "url": "https://v.daum.net/v/20251222174258621",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/seouleconomy/20251222174259984fnko.jpg",
+                        "sourceName": "서울경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/16/65/20220816053830865p484.png",
+                        "createdAt": "2025/12/22 17:42:58",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222174258621"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[테스트] LLM 정상기사",
+                              "[언론사픽] 탐독순",
+                              "[종합순] 편집메타_중복",
+                              "경제",
+                              "부동산",
+                              "[주요-2차] 부동산",
+                              "[1차] 경제 최신뉴스",
+                              "[뉴스탭 슬롯] 부동산",
+                              "[개인화] 부동산"
+                            ],
+                            "clusterId": [
+                              6067480, 5590576, 5890449, 5889429, 5001212,
+                              5969831, 5972146, 6024587, 5947052
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [
+                              42, 42, 42, 55, 11, 55, 55, 55, 42
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222174258621",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222174258621",
+                            "toros_click_ordnum": 7,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222174258621"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222174258621",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "토허구역 해제→확대 재지정→서울 전역으로···정책 혼선에 집값 오르고 전세값도 불안[2025 부동산시장 결산-정책]",
+                            "data-tiara-provider": "서울경제",
+                            "data-tiara-provider_id": "media-129",
+                            "data-tiara-author": "박형윤 기자",
+                            "data-tiara-category": "부동산",
+                            "data-tiara-category_id": "real_estate",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222081722351",
+                        "impressionId": "control",
+                        "title": "\"삼성SDI, 4분기·내년 실적 불안..자동차전지 부진 예상\"",
+                        "url": "https://v.daum.net/v/20251222081722351",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/dt/20251222081724190xzxo.png",
+                        "sourceName": "디지털타임스",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202209/02/65/20220902005845502fb9v.jpeg",
+                        "createdAt": "2025/12/22 08:17:22",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222081722351"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[언론사픽] 탐독순",
+                              "봇 테스트",
+                              "[언론사픽] 주요뉴스",
+                              "[테스트] LLM 정상기사",
+                              "[뉴스] 국내주식 뉴스",
+                              "주식",
+                              "경제",
+                              "삼성SDI",
+                              "[1차] 경제 최신뉴스",
+                              "[테스트]해외주식2",
+                              "삼성SDI",
+                              "삼성SDI_주식기사",
+                              "[개인화] 국내주식",
+                              "[뉴스] 해외주식"
+                            ],
+                            "clusterId": [
+                              5590576, 6035671, 5590543, 6067480, 6015299,
+                              5001079, 5889429, 6015317, 5972146, 6003626,
+                              1535764, 5129584, 5946788, 6005730
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "WEATHER",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "INTEREST",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [
+                              42, 31, 42, 42, 78, 11, 55, 79, 55, 31, 6, 6, 42,
+                              42
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222081722351",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222081722351",
+                            "toros_click_ordnum": 8,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222081722351"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222081722351",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "\"삼성SDI, 4분기·내년 실적 불안..자동차전지 부진 예상\"",
+                            "data-tiara-provider": "디지털타임스",
+                            "data-tiara-provider_id": "media-94",
+                            "data-tiara-author": "김남석",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "contentsStatus": { "data": "SUCCESS" }
+                }
+              ],
+              "contents": {},
+              "contentsStatus": {}
+            },
+            {
+              "name": "경제판 2",
+              "code": 283,
+              "nodeKey": null,
+              "uiType": "PAN_2_1",
+              "nodeType": "PAN",
+              "position": 2,
+              "attributes": {},
+              "children": [
+                {
+                  "name": "이미지 슬롯",
+                  "code": 300,
+                  "nodeKey": null,
+                  "uiType": "IMAGE_SLOT",
+                  "nodeType": "SLOT",
+                  "position": 1,
+                  "attributes": {
+                    "schema": [{ "title": "sourceName" }],
+                    "spec": "S336x200a.q80"
+                  },
+                  "children": [],
+                  "contents": {
+                    "data": [
+                      {
+                        "id": "hamny-QhmMyiRfQO",
+                        "impressionId": "control",
+                        "title": "오리온, 오너3세 담서원 부사장 승진..전략경영본부 출범",
+                        "url": "https://v.daum.net/v/QhmMyiRfQO",
+                        "displayType": "IMAGE",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/bloter/20251222173122330nemk.jpg",
+                        "sourceName": "블로터",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/02/65/20220802060425023nlot.png",
+                        "createdAt": "2025/12/22 17:31:22",
+                        "serviceCode": "contentview",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-QhmMyiRfQO"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "경제",
+                              "[관심사] 화이트_콘텐츠뷰"
+                            ],
+                            "clusterId": [5000019, 5931662],
+                            "clusterOperationGroup": ["INTEREST", "INTEREST"],
+                            "clusterTypeId": [11, 42],
+                            "clusterKeywordType": ["NONE", "NONE"],
+                            "contentUniqueKey": "hamny-QhmMyiRfQO",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "콘텐츠뷰",
+                            "toros_event_meta_id": "hamny-QhmMyiRfQO",
+                            "toros_click_ordnum": 5,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-QhmMyiRfQO"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-QhmMyiRfQO",
+                            "data-tiara-type": "IMAGE",
+                            "data-tiara-name": "오리온, 오너3세 담서원 부사장 승진..전략경영본부 출범",
+                            "data-tiara-provider": "블로터",
+                            "data-tiara-provider_id": "contentview-2031",
+                            "data-tiara-author": "지니투",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222141340137",
+                        "impressionId": "control",
+                        "title": "\"美 내년 금리 2회 내릴 것\"...유동성 공급 기대 [월가 딥다이브]",
+                        "url": "https://v.daum.net/v/20251222141340137",
+                        "displayType": "VIDEO",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/kedtv/20251222141847378fgpo.jpg",
+                        "sourceName": "한국경제TV",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/02/65/20220802040254544iiy5.png",
+                        "createdAt": "2025/12/22 14:13:40",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-20251222141340137"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "봇 테스트",
+                              "[개인화] 국내주식",
+                              "[언론사픽] 주요뉴스",
+                              "[언론사픽] 탐독순",
+                              "[테스트] LLM 비정상기사",
+                              "[뉴스] 국내주식 뉴스",
+                              "[종합순] 편집메타_중복",
+                              "[승인] 퀴즈풀_주요뉴스",
+                              "한국경제TV",
+                              "[주요-2차] 주식",
+                              "[종합순] 비복제기사(원천보도)",
+                              "주식",
+                              "[1차] 경제 최신뉴스",
+                              "[사용] 라이언 편집참고용",
+                              "[테스트]해외주식2",
+                              "[뉴스] 해외주식"
+                            ],
+                            "clusterId": [
+                              6035671, 5946788, 5590543, 5590576, 6043171,
+                              6015299, 5890449, 6064097, 494, 5969825, 5913282,
+                              5001079, 5972146, 5085535, 6003626, 6005730
+                            ],
+                            "clusterOperationGroup": [
+                              "WEATHER",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [
+                              31, 42, 42, 42, 42, 78, 42, 42, 21, 55, 42, 11,
+                              55, 31, 31, 42
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222141340137",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222141340137",
+                            "toros_click_ordnum": 6,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-20251222141340137"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222141340137",
+                            "data-tiara-type": "VIDEO",
+                            "data-tiara-name": "\"美 내년 금리 2회 내릴 것\"...유동성 공급 기대 [월가 딥다이브]",
+                            "data-tiara-provider": "한국경제TV",
+                            "data-tiara-provider_id": "media-134",
+                            "data-tiara-author": "조연 기자",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-P7tiutXSsw",
+                        "impressionId": "control",
+                        "title": "중국에 사활 건 한국 대기업들! 숨겨진 '이것' 얻기 위한 결단!",
+                        "url": "https://v.daum.net/v/P7tiutXSsw",
+                        "displayType": "IMAGE",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/newsaybiz/20251222103002423kdkz.jpg",
+                        "sourceName": "노머니",
+                        "sourceImageUrl": "https://t1.kakaocdn.net/harmony_static/daumchannel/channel/6789cb1d57b3ab779660a047.png",
+                        "createdAt": "2025/12/22 10:30:02",
+                        "serviceCode": "contentview",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-P7tiutXSsw"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "경제",
+                              "기업경제",
+                              "[취소-관심사] 블랙CP",
+                              "[통합피드] 콘텐츠뷰_블랙CP",
+                              "[관심사] 화이트_콘텐츠뷰"
+                            ],
+                            "clusterId": [
+                              5000019, 5623588, 5931664, 6023006, 5931662
+                            ],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "INTEREST",
+                              "INTEREST",
+                              "INTEREST",
+                              "INTEREST"
+                            ],
+                            "clusterTypeId": [11, 11, 42, 42, 42],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-P7tiutXSsw",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "콘텐츠뷰",
+                            "toros_event_meta_id": "hamny-P7tiutXSsw",
+                            "toros_click_ordnum": 7,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-P7tiutXSsw"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-P7tiutXSsw",
+                            "data-tiara-type": "IMAGE",
+                            "data-tiara-name": "중국에 사활 건 한국 대기업들! 숨겨진 '이것' 얻기 위한 결단!",
+                            "data-tiara-provider": "노머니",
+                            "data-tiara-provider_id": "contentview-540921",
+                            "data-tiara-author": "뉴세이",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-3h4QbhsAwj",
+                        "impressionId": "control",
+                        "title": "HD현대, 초대형 LNG이중연료 컨선 8척 확보..수퍼사이클 이후 최대 규모",
+                        "url": "https://v.daum.net/v/3h4QbhsAwj",
+                        "displayType": "IMAGE",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/snmnews/20251222141002088gkbk.jpg",
+                        "sourceName": "철강금속신문",
+                        "sourceImageUrl": "https://t1.kakaocdn.net/harmony_static/daumchannel/channel/65ea6e941bd2d9459812a98c.jpg",
+                        "createdAt": "2025/12/22 14:10:01",
+                        "serviceCode": "contentview",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_img",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_img",
+                          "tesla_content_id": "hamny-3h4QbhsAwj"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "경제",
+                              "[관심사] 그레이_콘텐츠뷰",
+                              "[관심사] 화이트_콘텐츠뷰"
+                            ],
+                            "clusterId": [5000019, 5931663, 5931662],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "INTEREST",
+                              "INTEREST"
+                            ],
+                            "clusterTypeId": [11, 42, 42],
+                            "clusterKeywordType": ["NONE", "NONE", "NONE"],
+                            "contentUniqueKey": "hamny-3h4QbhsAwj",
+                            "poolCode": "p_economy_img",
+                            "serviceName": "콘텐츠뷰",
+                            "toros_event_meta_id": "hamny-3h4QbhsAwj",
+                            "toros_click_ordnum": 8,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_img",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_img",
+                            "tesla_content_id": "hamny-3h4QbhsAwj"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-3h4QbhsAwj",
+                            "data-tiara-type": "IMAGE",
+                            "data-tiara-name": "HD현대, 초대형 LNG이중연료 컨선 8척 확보..수퍼사이클 이후 최대 규모",
+                            "data-tiara-provider": "철강금속신문",
+                            "data-tiara-provider_id": "contentview-550551",
+                            "data-tiara-author": "철강금속신문",
+                            "data-tiara-category": "비즈니스",
+                            "data-tiara-category_id": "industry",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "contentsStatus": { "data": "SUCCESS" }
+                },
+                {
+                  "name": "텍스트 슬롯",
+                  "code": 302,
+                  "nodeKey": null,
+                  "uiType": "TEXT_SLOT",
+                  "nodeType": "SLOT",
+                  "position": 2,
+                  "attributes": {
+                    "na": { "unitId": "DAN-28k4J8vSXB36A89Z", "position": "8" }
+                  },
+                  "children": [],
+                  "contents": {
+                    "data": [
+                      {
+                        "id": "hamny-20251222175904239",
+                        "impressionId": "control",
+                        "title": "신진호 \"내년 다크호스는 통신·바이오..코스닥 1400까지 오를 수 있어\"",
+                        "url": "https://v.daum.net/v/20251222175904239",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/ked/20251222175905321zzge.jpg",
+                        "sourceName": "한국경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202207/11/65/20220711020749961vcp9.jpeg",
+                        "createdAt": "2025/12/22 17:59:04",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222175904239"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "주식",
+                              "코스닥",
+                              "경제",
+                              "[테스트]국내주식 뉴스",
+                              "[주요-2차] 주식",
+                              "[1차] 경제 최신뉴스",
+                              "[뉴스탭 슬롯] 국내주식",
+                              "[테스트]해외주식2",
+                              "[뉴스] 해외주식",
+                              "[뉴스] 국내주식"
+                            ],
+                            "clusterId": [
+                              5001079, 5556219, 5889429, 6002040, 5969825,
+                              5972146, 6024585, 6003626, 6005730, 6005729
+                            ],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "INTEREST",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "ECONOMY",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [
+                              11, 11, 55, 31, 55, 55, 55, 31, 42, 42
+                            ],
+                            "clusterKeywordType": [
+                              "INTEREST",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222175904239",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222175904239",
+                            "toros_click_ordnum": 9,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222175904239"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222175904239",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "신진호 \"내년 다크호스는 통신·바이오..코스닥 1400까지 오를 수 있어\"",
+                            "data-tiara-provider": "한국경제",
+                            "data-tiara-provider_id": "media-3",
+                            "data-tiara-author": "박한신",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222175431100",
+                        "impressionId": "control",
+                        "title": "\"다음은 항공엔진이다\" .. 새로운 도전나선 두산에너빌리티",
+                        "url": "https://v.daum.net/v/20251222175431100",
+                        "displayType": "TEXT",
+                        "imageUrl": null,
+                        "sourceName": "매일경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/17/65/202208170418344203cxb.jpeg",
+                        "createdAt": "2025/12/22 17:54:31",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222175431100"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "두산",
+                              "두산_주식기사",
+                              "두산에너빌리티",
+                              "두산중공업",
+                              "두산에너빌리티_주식기사",
+                              "[1차] 경제 최신뉴스",
+                              "두산"
+                            ],
+                            "clusterId": [
+                              5856743, 5856744, 6015335, 1535844, 5129619,
+                              5972146, 6015405
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [6, 6, 79, 6, 6, 55, 79],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222175431100",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222175431100",
+                            "toros_click_ordnum": 10,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222175431100"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222175431100",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "\"다음은 항공엔진이다\" .. 새로운 도전나선 두산에너빌리티",
+                            "data-tiara-provider": "매일경제",
+                            "data-tiara-provider_id": "media-7",
+                            "data-tiara-author": "이진한 기자(mystic2j@mk.co.kr)",
+                            "data-tiara-category": "비즈니스",
+                            "data-tiara-category_id": "industry",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251221212504517",
+                        "impressionId": "control",
+                        "title": "차세대 비만약 핵심기술 K바이오가 장악[미리보는 이데일리 신문]",
+                        "url": "https://v.daum.net/v/20251221212504517",
+                        "displayType": "TEXT",
+                        "imageUrl": null,
+                        "sourceName": "이데일리",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/04/65/20220804082712407cf8s.jpeg",
+                        "createdAt": "2025/12/21 21:25:04",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251221212504517"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "주식",
+                              "미리보는 이데일리 신문",
+                              "[1차] 경제 최신뉴스"
+                            ],
+                            "clusterId": [5001079, 5641294, 5972146],
+                            "clusterOperationGroup": [
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [11, 25, 55],
+                            "clusterKeywordType": ["INTEREST", "NONE", "NONE"],
+                            "contentUniqueKey": "hamny-20251221212504517",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251221212504517",
+                            "toros_click_ordnum": 11,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251221212504517"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251221212504517",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "차세대 비만약 핵심기술 K바이오가 장악[미리보는 이데일리 신문]",
+                            "data-tiara-provider": "이데일리",
+                            "data-tiara-provider_id": "media-6",
+                            "data-tiara-author": "박지애",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222115241798",
+                        "impressionId": "control",
+                        "title": "와, 지금이라도 탈출해야 하나···\"비트코인, 내년 초 '여기'까지 꺾일 수도\" 전망 나왔다",
+                        "url": "https://v.daum.net/v/20251222115241798",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/seouleconomy/20251222153142691ztnh.jpg",
+                        "sourceName": "서울경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/16/65/20220816053830865p484.png",
+                        "createdAt": "2025/12/22 11:52:41",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222115241798"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "많이 본 뉴스",
+                              "[뉴스] 국내주식 뉴스",
+                              "봇 테스트",
+                              "[개인화] 국내주식",
+                              "[언론사픽] 탐독순",
+                              "[언론사픽] 주요뉴스",
+                              "[테스트] LLM 비정상기사",
+                              "저품질 기사 모음 부모클러스터",
+                              "[저품질-뉴스]  타이틀",
+                              "비트코인",
+                              "경제",
+                              "경제",
+                              "[뉴스] 가상화폐 뉴스",
+                              "[1차] 경제 최신뉴스",
+                              "[테스트]가상자산 뉴스",
+                              "[뉴스탭 슬롯] 가상자산",
+                              "[뉴스] 가상자산"
+                            ],
+                            "clusterId": [
+                              5852853, 6015299, 6035671, 5946788, 5590576,
+                              5590543, 6043171, 5835180, 5835182, 5555996,
+                              5000019, 5889429, 6015302, 5972146, 6001694,
+                              6024586, 6005733
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "ECONOMY",
+                              "WEATHER",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "INTEREST",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [
+                              71, 78, 31, 42, 42, 42, 42, 42, 42, 11, 11, 55,
+                              78, 55, 31, 55, 42
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222115241798",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222115241798",
+                            "toros_click_ordnum": 12,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222115241798"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222115241798",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "와, 지금이라도 탈출해야 하나···\"비트코인, 내년 초 '여기'까지 꺾일 수도\" 전망 나왔다",
+                            "data-tiara-provider": "서울경제",
+                            "data-tiara-provider_id": "media-129",
+                            "data-tiara-author": "조수연 기자",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222115103691",
+                        "impressionId": "control",
+                        "title": "리플 \"스테이블코인·커스터디 인프라, 2026년 기관 금융 표준으로 도약할 것\"",
+                        "url": "https://v.daum.net/v/20251222115103691",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/ked/20251222115104579vrjx.jpg",
+                        "sourceName": "한국경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202207/11/65/20220711020749961vcp9.jpeg",
+                        "createdAt": "2025/12/22 11:51:03",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222115103691"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[테스트] LLM 정상기사",
+                              "경제",
+                              "스테이블코인",
+                              "[1차] IT/과학 전체뉴스",
+                              "[뉴스] 가상화폐 뉴스",
+                              "[1차] 경제 최신뉴스",
+                              "[개인화] 가상자산",
+                              "[뉴스] 가상자산"
+                            ],
+                            "clusterId": [
+                              6067480, 5889429, 5556002, 5972154, 6015302,
+                              5972146, 5946170, 6005733
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "ECONOMY",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [42, 55, 11, 55, 78, 55, 42, 42],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222115103691",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222115103691",
+                            "toros_click_ordnum": 13,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222115103691"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222115103691",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "리플 \"스테이블코인·커스터디 인프라, 2026년 기관 금융 표준으로 도약할 것\"",
+                            "data-tiara-provider": "한국경제",
+                            "data-tiara-provider_id": "media-3",
+                            "data-tiara-author": "",
+                            "data-tiara-category": "IT",
+                            "data-tiara-category_id": "it",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222084344991",
+                        "impressionId": "control",
+                        "title": "하나證 \"삼전·하닉 실적상향 여지 여전..전망치 대폭상향 필요\"",
+                        "url": "https://v.daum.net/v/20251222084344991",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/yonhap/20251222084344721wbrw.jpg",
+                        "sourceName": "연합뉴스",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202207/27/65/20220727021541432ch5p.png",
+                        "createdAt": "2025/12/22 08:43:44",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222084344991"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[테스트] LLM 정상기사",
+                              "주식",
+                              "경제",
+                              "[개인화] 국내주식"
+                            ],
+                            "clusterId": [6067480, 5001079, 5889429, 5946788],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "INTEREST",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [42, 11, 55, 42],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "INTEREST",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222084344991",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222084344991",
+                            "toros_click_ordnum": 14,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222084344991"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222084344991",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "하나證 \"삼전·하닉 실적상향 여지 여전..전망치 대폭상향 필요\"",
+                            "data-tiara-provider": "연합뉴스",
+                            "data-tiara-provider_id": "media-2",
+                            "data-tiara-author": "김지연",
+                            "data-tiara-category": "주식",
+                            "data-tiara-category_id": "stock",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222175430099",
+                        "impressionId": "control",
+                        "title": "두산 가스터빈의 경쟁력 .. 11m 설비에 0.05mm 오차도 허용안해",
+                        "url": "https://v.daum.net/v/20251222175430099",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/mk/20251222175431243bmzo.jpg",
+                        "sourceName": "매일경제",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202208/17/65/202208170418344203cxb.jpeg",
+                        "createdAt": "2025/12/22 17:54:30",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222175430099"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "[언론사픽] 주요뉴스",
+                              "경제",
+                              "두산",
+                              "두산_주식기사",
+                              "[1차] 경제 최신뉴스",
+                              "[주요-2차] 산업",
+                              "두산"
+                            ],
+                            "clusterId": [
+                              5590543, 5889429, 5856743, 5856744, 5972146,
+                              5969821, 6015405
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "ECONOMY"
+                            ],
+                            "clusterTypeId": [42, 55, 6, 6, 55, 55, 79],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222175430099",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222175430099",
+                            "toros_click_ordnum": 15,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222175430099"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222175430099",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "두산 가스터빈의 경쟁력 .. 11m 설비에 0.05mm 오차도 허용안해",
+                            "data-tiara-provider": "매일경제",
+                            "data-tiara-provider_id": "media-7",
+                            "data-tiara-author": "이진한 기자(mystic2j@mk.co.kr)",
+                            "data-tiara-category": "비즈니스",
+                            "data-tiara-category_id": "industry",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      },
+                      {
+                        "id": "hamny-20251222173949514",
+                        "impressionId": "control",
+                        "title": "분당점 문 닫는 롯데백화점..폐점 점포 또 나올까",
+                        "url": "https://v.daum.net/v/20251222173949514",
+                        "displayType": "TEXT",
+                        "imageUrl": "https://t1.daumcdn.net/news/202512/22/ZDNetKorea/20251222173950979mbnt.jpg",
+                        "sourceName": "지디넷코리아",
+                        "sourceImageUrl": "https://t1.daumcdn.net/news/202209/02/65/20220902084542544atwe.png",
+                        "createdAt": "2025/12/22 17:39:49",
+                        "serviceCode": "media",
+                        "summary": null,
+                        "badgeText": null,
+                        "videoPlayTime": 0,
+                        "teslaFeedback": {
+                          "tesla_experiment_key": "p_economy_txt",
+                          "tesla_variation_key": "control",
+                          "tesla_learning_key": "m_money_txt",
+                          "tesla_content_id": "hamny-20251222173949514"
+                        },
+                        "tiara": {
+                          "custom": {
+                            "clusterTitle": [
+                              "많이 본 뉴스",
+                              "[테스트] LLM 비정상기사",
+                              "[언론사픽] 탐독순",
+                              "봇 테스트",
+                              "[언론사픽] 주요뉴스",
+                              "경제",
+                              "롯데 유동성 위기설",
+                              "[1차] 경제 최신뉴스",
+                              "[주요-2차] 산업",
+                              "경기도 성남시"
+                            ],
+                            "clusterId": [
+                              5852853, 6043171, 5590576, 6035671, 5590543,
+                              5889429, 6009557, 5972146, 5969821, 1691258
+                            ],
+                            "clusterOperationGroup": [
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "WEATHER",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS",
+                              "NEWS"
+                            ],
+                            "clusterTypeId": [
+                              71, 42, 42, 31, 42, 55, 1, 55, 55, 7
+                            ],
+                            "clusterKeywordType": [
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE",
+                              "NONE"
+                            ],
+                            "contentUniqueKey": "hamny-20251222173949514",
+                            "poolCode": "p_economy_txt",
+                            "serviceName": "뉴스",
+                            "toros_event_meta_id": "hamny-20251222173949514",
+                            "toros_click_ordnum": 16,
+                            "toros_user_id_type": "uuid",
+                            "toros_imp_id": "control",
+                            "tesla_experiment_key": "p_economy_txt",
+                            "tesla_variation_key": "control",
+                            "tesla_learning_key": "m_money_txt",
+                            "tesla_content_id": "hamny-20251222173949514"
+                          },
+                          "event": {
+                            "data-tiara-id": "hamny-20251222173949514",
+                            "data-tiara-type": "TEXT",
+                            "data-tiara-name": "분당점 문 닫는 롯데백화점..폐점 점포 또 나올까",
+                            "data-tiara-provider": "지디넷코리아",
+                            "data-tiara-provider_id": "media-294",
+                            "data-tiara-author": "김민아 기자",
+                            "data-tiara-category": "경제",
+                            "data-tiara-category_id": "economy",
+                            "data-tiara-imp_id": "control"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "contentsStatus": { "data": "SUCCESS" }
+                }
+              ],
+              "contents": {},
+              "contentsStatus": {}
+            }
+          ],
+          "contents": {},
+          "contentsStatus": {}
+        }
+      ],
+      "contents": {},
+      "contentsStatus": {},
+      "version": 1
+    }
+  ],
+  "customCookies": [],
+  "apiStatus": {
+    "tesla_p_economy_img": "SUCCESS",
+    "tesla_p_economy_txt": "SUCCESS"
+  },
+  "user": {
+    "tiaraAB": null,
+    "login": false,
+    "integration": false,
+    "daumUser": false,
+    "profileImage": "",
+    "daumName": "",
+    "birthday": "",
+    "gender": "UNKNOWN",
+    "solar": true,
+    "leapMonth": false
+  },
+  "fallback": false,
+  "viewName": "PC TOP",
+  "attributes": {}
+}

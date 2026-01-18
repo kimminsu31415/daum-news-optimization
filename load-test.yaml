@@ -1,0 +1,19 @@
+config:
+  target: 'http://localhost:3000'
+  phases:
+    - duration: 60
+      arrivalRate: 10
+      name: Warm up
+    - duration: 60
+      arrivalRate: 50
+      rampTo: 100
+      name: Ramp up load
+
+scenarios:
+  - name: '뉴스 상세 조회 및 추천 API 호출'
+    flow:
+      - get:
+          url: '/news/hamny-08v0poJ6PH'
+      - think: 1
+      - get:
+          url: '/news/hamny-08v0poJ6PH/recommend'

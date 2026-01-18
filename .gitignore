@@ -1,0 +1,25 @@
+node_modules/
+dist/
+mysql_data/
+*.log
+.DS_Store
+.env
+.env.local
+Thumbs.db
+desktop.ini
+
+# NestJS build info
+*.tsbuildinfo
+
+# OS metadata
+.Spotlight-V100
+.Trashes
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
